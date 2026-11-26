@@ -1,0 +1,142 @@
+[
+ {
+  "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+  "InstLine" : 1,
+  "InstName" : "pentagon_top",
+  "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+  "ModuleLine" : 1,
+  "ModuleName" : "pentagon_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 46,
+    "InstName" : "z_pll",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/gowin_rpll1/gowin_rpll1.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "rPLL_z80"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 53,
+    "InstName" : "r_pll",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "rPLL_psram"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 313,
+    "InstName" : "mem_subsys",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/psram_controller.sv",
+    "ModuleLine" : 11,
+    "ModuleName" : "PsramController"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 338,
+    "InstName" : "u_rom_loader",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/fast_loader.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "flash_rom_loader"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 402,
+    "InstName" : "u_mem_manager",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/fast_memory.sv",
+    "ModuleLine" : 21,
+    "ModuleName" : "memory_manager"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 431,
+    "InstName" : "u_z80",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80a.vhd",
+    "ModuleLine" : 82,
+    "ModuleName" : "T80a",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80a.vhd",
+      "InstLine" : 170,
+      "InstName" : "u0",
+      "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80.vhd",
+      "ModuleLine" : 88,
+      "ModuleName" : "T80",
+      "SubInsts" : [
+       {
+        "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80.vhd",
+        "InstLine" : 282,
+        "InstName" : "mcode",
+        "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_MCode.vhd",
+        "ModuleLine" : 80,
+        "ModuleName" : "T80_MCode"
+       },
+       {
+        "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80.vhd",
+        "InstLine" : 358,
+        "InstName" : "alu",
+        "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_ALU.vhd",
+        "ModuleLine" : 74,
+        "ModuleName" : "T80_ALU"
+       },
+       {
+        "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80.vhd",
+        "InstLine" : 1167,
+        "InstName" : "Regs",
+        "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_Reg.vhd",
+        "ModuleLine" : 75,
+        "ModuleName" : "T80_Reg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 457,
+    "InstName" : "u_video",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/video.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "pentagon_lcd_video"
+   },
+   {
+    "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+    "InstLine" : 474,
+    "InstName" : "kbr",
+    "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/keyboard.sv",
+    "ModuleLine" : 10,
+    "ModuleName" : "keyboard",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/keyboard.sv",
+      "InstLine" : 50,
+      "InstName" : "usb_controller",
+      "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukp.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "ukp2key",
+      "SubInsts" : [
+       {
+        "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukp.v",
+        "InstLine" : 19,
+        "InstName" : "ukp",
+        "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukp.v",
+        "ModuleLine" : 51,
+        "ModuleName" : "ukp",
+        "SubInsts" : [
+         {
+          "InstFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukp.v",
+          "InstLine" : 107,
+          "InstName" : "ukprom",
+          "ModuleFile" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukprom.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ukprom"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

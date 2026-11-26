@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="pentagon_top" Register="75" Lut="179" T_Register="1661(75)" T_Alu="168(0)" T_Lut="4169(179)" T_Bsram="19(0)" T_Ssram="12(0)">
+ <SubModule name="gw_gao_inst_0" Register="489" Alu="11" Lut="420" Bsram="2" T_Register="489(489)" T_Alu="11(11)" T_Lut="420(420)" T_Bsram="2(2)"/>
+ <SubModule name="z_pll"/>
+ <SubModule name="r_pll"/>
+ <SubModule name="mem_subsys" Register="104" Alu="14" Lut="78" T_Register="104(104)" T_Alu="14(14)" T_Lut="78(78)"/>
+ <SubModule name="u_rom_loader" Register="39" Lut="78" T_Register="39(39)" T_Lut="78(78)"/>
+ <SubModule name="u_mem_manager" Register="38" Lut="66" Bsram="16" T_Register="38(38)" T_Lut="66(66)" T_Bsram="16(16)"/>
+ <SubModule name="u_z80" Register="20" Lut="58" T_Register="596(20)" T_Alu="92(0)" T_Lut="2364(58)" T_Bsram="1(0)" T_Ssram="12(0)">
+  <SubModule name="u0" Register="576" Alu="85" Lut="1996" Bsram="1" T_Register="576(576)" T_Alu="92(85)" T_Lut="2306(1996)" T_Bsram="1(1)" T_Ssram="12(0)">
+   <SubModule name="mcode" Lut="302" T_Lut="302(302)"/>
+   <SubModule name="alu" Alu="7" Lut="8" T_Alu="7(7)" T_Lut="8(8)"/>
+   <SubModule name="Regs" Ssram="12" T_Ssram="12(12)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="u_video" Register="67" Alu="4" Lut="99" T_Register="67(67)" T_Alu="4(4)" T_Lut="99(99)"/>
+ <SubModule name="kbr" Register="43" Lut="440" T_Register="253(43)" T_Alu="47(0)" T_Lut="885(440)">
+  <SubModule name="usb_controller" Register="57" Lut="14" T_Register="210(57)" T_Alu="47(0)" T_Lut="445(14)">
+   <SubModule name="ukp" Register="149" Alu="47" Lut="207" T_Register="153(149)" T_Alu="47(47)" T_Lut="431(207)">
+    <SubModule name="ukprom" Register="4" Lut="224" T_Register="4(4)" T_Lut="224(224)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+</Module>

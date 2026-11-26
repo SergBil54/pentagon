@@ -1,0 +1,151 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\fast_loader.sv'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\gowin_rpll\gowin_rpll.v'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\gowin_rpll1\gowin_rpll1.v'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\keyboard.sv'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv'
+Undeclared symbol 'pll_lock', assumed default net type 'wire'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":58)
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv'
+Undeclared symbol 'cs_n_tbuf', assumed default net type 'wire'("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":182)
+Undeclared symbol 'rwds_tbuf', assumed default net type 'wire'("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":186)
+Undeclared symbol 'rwds_oen_tbuf', assumed default net type 'wire'("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":186)
+Undeclared symbol 'ck_tbuf', assumed default net type 'wire'("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":201)
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukprom.v'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\src\video.sv'
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Pack.vhd'
+Analyzing package 't80_pack'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Pack.vhd":61)
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80.vhd'
+Analyzing entity 't80'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80.vhd":88)
+Analyzing architecture 'rtl'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80.vhd":135)
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_ALU.vhd'
+Analyzing entity 't80_alu'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_ALU.vhd":74)
+Analyzing architecture 'rtl'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_ALU.vhd":103)
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_MCode.vhd'
+Analyzing entity 't80_mcode'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_MCode.vhd":80)
+Analyzing architecture 'rtl'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_MCode.vhd":160)
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Reg.vhd'
+Analyzing entity 't80_reg'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Reg.vhd":75)
+Analyzing architecture 'rtl'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Reg.vhd":98)
+Analyzing VHDL file 'F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80a.vhd'
+Analyzing entity 't80a'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80a.vhd":82)
+Analyzing architecture 'rtl'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80a.vhd":109)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v'
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'
+Analyzing included file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_expression.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_parameter.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_0\gw_ao_init.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_top_define.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing included file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\ao_control\gw_con_parameter.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Back to file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Analyzing Verilog file 'C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\gw_jtag.v'
+Analyzing Verilog file 'F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\gw_gao_top.v'
+Compiling module 'pentagon_top'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":1)
+WARN  (EX3780) : Using initial value of 'dout_byte' since it is never assigned("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":220)
+Compiling module 'rPLL_z80'("F:\FPGA_projects\zx_pentagon\pentagon\src\gowin_rpll1\gowin_rpll1.v":10)
+Compiling module 'rPLL_psram'("F:\FPGA_projects\zx_pentagon\pentagon\src\gowin_rpll\gowin_rpll.v":10)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":239)
+WARN  (EX3791) : Expression size 16 truncated to fit in target size 8("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":243)
+WARN  (EX3791) : Expression size 23 truncated to fit in target size 22("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":251)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":260)
+WARN  (EX2176) : Inequality operator may evaluate to 'x' due to comparison with 'x' or 'z'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":267)
+WARN  (EX3791) : Expression size 23 truncated to fit in target size 22("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":273)
+WARN  (EX3073) : Port 'Q1' remains unconnected for this instance("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":183)
+WARN  (EX3073) : Port 'Q1' remains unconnected for this instance("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":202)
+Compiling module 'PsramController'("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":11)
+WARN  (EX3791) : Expression size 16 truncated to fit in target size 15("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":163)
+WARN  (EX2565) : Input 'TX' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":183)
+WARN  (EX2565) : Input 'TX' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":202)
+WARN  (EX3670) : Actual bit length 1 differs from formal bit length 2 for port 'O_psram_ck'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":326)
+WARN  (EX3670) : Actual bit length 1 differs from formal bit length 2 for port 'IO_psram_rwds'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":327)
+WARN  (EX3670) : Actual bit length 8 differs from formal bit length 16 for port 'IO_psram_dq'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":328)
+WARN  (EX3670) : Actual bit length 1 differs from formal bit length 2 for port 'O_psram_cs_n'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":329)
+Compiling module 'flash_rom_loader'("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_loader.sv":1)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_loader.sv":124)
+WARN  (EX3670) : Actual bit length 8 differs from formal bit length 16 for port 'psram_din'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":351)
+Compiling module 'memory_manager'("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":21)
+Extracting RAM for identifier 'bram_vram'("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":135)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":201)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":218)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":239)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("F:\FPGA_projects\zx_pentagon\pentagon\src\fast_memory.sv":257)
+WARN  (EX3670) : Actual bit length 8 differs from formal bit length 16 for port 'psram_din'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":422)
+WARN  (EX3670) : Actual bit length 2 differs from formal bit length 6 for port 'led'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":426)
+Switching to VHDL mode to elaborate design unit 'T80a'("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":450)
+Processing 'T80a(rtl)'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80a.vhd":82)
+Processing 'T80(iowait=1)(rtl)'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80.vhd":88)
+Processing 'T80_MCode(rtl)'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_MCode.vhd":80)
+Processing 'T80_ALU(rtl)'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_ALU.vhd":74)
+WARN  (EX4160) : Latch inferred for net 'Q_reg[7]'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80.vhd":974)
+Processing 'T80_Reg(rtl)'("F:\FPGA_projects\zx_pentagon\pentagon\src\t80\T80_Reg.vhd":75)
+Returning to Verilog mode to proceed with elaboration("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":450)
+Compiling module 'pentagon_lcd_video'("F:\FPGA_projects\zx_pentagon\pentagon\src\video.sv":1)
+Compiling module 'keyboard'("F:\FPGA_projects\zx_pentagon\pentagon\src\keyboard.sv":10)
+Compiling module 'ukp2key'("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":1)
+Compiling module 'ukp'("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":51)
+Compiling module 'ukprom'("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukprom.v":1)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 1("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":122)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 14("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":157)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 14("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":165)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":176)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":195)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 7("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":202)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":205)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 14("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":215)
+WARN  (EX3791) : Expression size 25 truncated to fit in target size 24("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":223)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("F:\FPGA_projects\zx_pentagon\pentagon\src\ukp\ukp.v":44)
+WARN  (EX1998) : Net 'rom_tested' does not have a driver("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":143)
+Compiling module 'gw_gao'("F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\RTL_GAO\gw_gao_top.v":1)
+Compiling module 'GW_JTAG'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\gw_jtag.v":1)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_CON\gw_con_top.v":377)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_top.v":3042)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Extracting RAM for identifier '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_mem_ctrl.v":1256)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_crc32.v":74)
+Compiling module '**'("C:\Gowin\Gowin_V1.9.11.03_x64\IDE\data\ipcores\GAO\GW_AO_0\gw_ao_match.v":374)
+Trying to combine GAO to RTL design
+NOTE  (EX0101) : Current top module is "pentagon_top"
+WARN  (EX0211) : The output port "O_psram_ck[1]" of module "PsramController" has no driver, assigning undriven bits to Z, simulation mismatch possible("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":30)
+WARN  (EX0211) : The output port "O_psram_cs_n[1]" of module "PsramController" has no driver, assigning undriven bits to Z, simulation mismatch possible("F:\FPGA_projects\zx_pentagon\pentagon\src\psram_controller.sv":33)
+WARN  (EX0211) : The output port "O_psram_ck_n[0]" of module "pentagon_top" has no driver, assigning undriven bits to Z, simulation mismatch possible("F:\FPGA_projects\zx_pentagon\pentagon\src\pentagon_top.sv":13)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "F:\FPGA_projects\zx_pentagon\pentagon\impl\gwsynthesis\pentagon.vg" completed
+ERROR (CK0021) : Instance 'mem_subsys/oddr_ck'(ODDR) of module 'pentagon_top' cannot drive instance 'gw_gao_inst_0/u_la0_top/u_ao_mem_ctrl/data_reg_dly_65_s0'(DFF) by wire 'PsramController/O_psram_ck_d[0]'
+WARN  (ST0001) : Ignored static timing analysis because of the failure of circuit analysis checking
+GowinSynthesis finish

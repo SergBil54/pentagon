@@ -1,0 +1,83 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/fast_loader.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/fast_memory.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/gowin_rpll1/gowin_rpll1.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/keyboard.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/pentagon_top.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/psram_controller.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukp.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/ukp/ukprom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/video.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_ALU.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_MCode.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_Pack.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80_Reg.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "F:/FPGA_projects/zx_pentagon/pentagon/src/t80/T80a.vhd",
+   "Type" : "vhdl"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "F:/FPGA_projects/zx_pentagon/pentagon/impl/temp/rtl_parser.result",
+ "Top" : "pentagon_top",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}
